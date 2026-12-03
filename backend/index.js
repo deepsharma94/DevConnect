@@ -14,39 +14,14 @@ import fileUpload from "express-fileupload";
 // dotenv.config();
 // const app = express();
 // app.use(express.json());
-// app.use(express.urlencoded({ extended: true }));
-// app.use(cors());
-// const server = http.createServer(app);
-// const io = new Server(server, {
-//   cors: {
-//     origin: "http://localhost:3000",
+
 //     methods: ["GET", "POST"],
 //   },
 // });
 
 // app.use(
 //   fileUpload({
-//     useTempFiles: true,
-//     tempFileDir: "/tmp/",
-//     createParentPath: true,
-//   })
-// );
-
-// app.use(bodyParser.json({ extended: true }));
-// app.use(bodyParser.urlencoded({ extended: true }));
-
-// app.use("/", Routes);
-// app.use(express.json());
-
-// database();
-
-// io.on("connection", (socket) => {
-//   socket.on("join_room", (room) => {
-//     socket.join(room);
-//     console.log(`User with ID: ${socket.id} joined room: ${room}`);
-//   });
-
-//   socket.on("typing", (data) => {
+/typing", (data) => {
 //     socket.to(data.room).emit("display_typing", data.username);
 //   });
 
@@ -85,9 +60,44 @@ import fileUpload from "express-fileupload";
 // import bodyParser from "body-parser";
 // import dotenv from "dotenv";
 // import http from "http";
-// import { Server } from "socket.io";
-// import fileUpload from "express-fileupload";
 
+
+
+
+/ app.use(express.urlencoded({ extended: true }));
+// app.use(cors());
+// const server = http.createServer(app);
+// const io = new Server(server, {
+//   cors: {
+//     origin: "http://localhost:3000",
+
+/ app.use(express.urlencoded({ extended: true }));
+// app.use(cors());
+// const server = http.createServer(app);
+// const io = new Server(server, {
+//   cors: {
+//     origin: "http://localhost:3000",
+/ app.use(express.urlencoded({ extended: true }));
+// app.use(cors());
+// const server = http.createServer(app);
+// const io = new Server(server, {
+//   cors: {
+//     origin: "http://localhost:3000",
+/ app.use(express.urlencoded({ extended: true }));
+// app.use(cors());
+// const server = http.createServer(app);
+// const io = new Server(server, {
+//   cors: {
+//     origin: "http://localhost:3000",
+web socket .io
+
+
+/ app.use(express.urlencoded({ extended: true }));
+// app.use(cors());
+// const server = http.createServer(app);
+// const io = new Server(server, {
+//   cors: {
+//     origin: "http://localhost:3000",
 // dotenv.config();
 // const app = express();
 // app.use(express.json());
